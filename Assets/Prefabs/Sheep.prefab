@@ -51,6 +51,10 @@ MonoBehaviour:
   canEat: 0
   eatCooldown: 5
   moveSpeed: 4.5
+  startMoveDistance: 0.6
+  stopMoveDistance: 0.15
+  acceleration: 1.5
+  deceleration: 4.5
   life: 100
 --- !u!65 &1210649524451258313
 BoxCollider:

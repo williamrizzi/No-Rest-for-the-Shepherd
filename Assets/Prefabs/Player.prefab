@@ -243,7 +243,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 5
-  sheepList: []
 --- !u!114 &3966753383854086315
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -256,7 +255,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a74d7b6669373ce4c93a411fb11f85ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlockManager
-  player: {fileID: 0}
   sheepList: []
-  followDistance: 1.2
-  moveSpeed: 4
+  baseDistance: 1
+  distanceIncrement: 0.6
+  lateralSpread: 0.5
+  sameSideChance: 0
+  trailRecordInterval: 0.125
